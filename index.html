@@ -1,0 +1,42 @@
+<! DOCTYPE html>
+<html>
+<head>
+    <title>Sample Page</title>
+    <meta charset="UTF-8">
+    <style>
+        #dog {
+            position: fixed;
+            left: 20px;
+            bottom: 40px;
+            font-size: 48px;
+            transform: translateY(0);
+            transition: transform 0.06s linear;
+            user-select: none;
+            pointer-events: none;
+            filter: drop-shadow(0 6px 8px rgba(0,0,0,0.25));
+            }
+    </style>
+</head>
+<body>
+    <label for="waveform">Waveform:</label>
+    <select id="waveform">
+        <option value="sine">Sine</option>
+        <option value="sawtooth">Sawtooth</option>
+    </select>
+
+    <button>Start Playing</button>
+    <p>Use your keyboard to play:</p>
+
+    <pre>
+    Z   S   X   D   C   V   G   B   H   N   J   M
+    C   C#  D   D#  E   F   F#  G   G#  A   A#  B
+
+    Q   2   W   3   E   R   5   T   6   Y   7   U
+    C   C#  D   D#  E   F   F#  G   G#  A   A#  B
+    </pre>
+
+    <div id="dog" aria-hidden="true">🐶</div>
+    
+</body>     
+<script src='main.js'></script>
+</html>
